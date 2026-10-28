@@ -1,0 +1,29 @@
+{
+  "n_rows": 127,
+  "n_video_rows": 7,
+  "n_image_rows": 120,
+  "loo_cv_accuracy": 0.6141732283464567,
+  "loo_cv_precision": 0.6029411764705882,
+  "loo_cv_recall": 0.6507936507936508,
+  "confusion_matrix": [
+    [
+      37,
+      27
+    ],
+    [
+      22,
+      41
+    ]
+  ],
+  "coefficients": {
+    "metadata": 0.14250548317827216,
+    "frequency": 0.007839750595279717,
+    "temporal_consistency": -0.09416967620094749,
+    "face_analysis": -0.05989756808925318,
+    "compression_analysis": 0.4252285180410805,
+    "audio_analysis": 0.0,
+    "deepfake_ensemble": -0.09769210468868447,
+    "generative_artifact": 1.105893016045291
+  },
+  "intercept": -0.5514090110034867
+}
