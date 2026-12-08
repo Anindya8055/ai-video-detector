@@ -1,5 +1,8 @@
 # AI Video Detector
 
+![AI Video Detector](docs/cover.jpg)
+
+
 Multi-signal AI/deepfake video detection platform: FastAPI + PyTorch/OpenCV backend, Next.js 15 frontend.
 
 ## What's implemented
