@@ -5,6 +5,16 @@
 
 Multi-signal AI/deepfake video detection platform: FastAPI + PyTorch/OpenCV backend, Next.js 15 frontend.
 
+## Screenshots
+
+**Start screen**
+
+![Start screen](docs/screenshots/start.jpg)
+
+**Analysis result**
+
+![Analysis result](docs/screenshots/result.jpg)
+
 ## What's implemented
 
 - **Real pipeline, no mocked results.** Every score comes from actual analysis of the uploaded video.
